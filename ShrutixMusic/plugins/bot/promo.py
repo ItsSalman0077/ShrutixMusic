@@ -25,7 +25,7 @@ from config import SHASHANK_PIC
 async def promo_post(client, message):
 
     promo_text = f"""
-<b>{app.mention} — ᴍᴜꜱɪᴄ ʙᴏᴛ 🎧</b>
+<b>{nand.mention} — ᴍᴜꜱɪᴄ ʙᴏᴛ 🎧</b>
 
 <blockquote><b>
 ๏ ᴛʜɪs ɪs ᴀ ᴘᴏᴡᴇʀғᴜʟ ᴍᴜsɪᴄ ʙᴏᴛ ғᴏʀ ᴛᴇʟᴇɢʀᴀᴍ  
@@ -35,7 +35,7 @@ async def promo_post(client, message):
 ๏ ᴄᴏɴsᴛᴀɴᴛ 24x7 ᴜᴘᴛɪᴍᴇ | ɴᴏ ᴇʀʀᴏʀ | ɴᴏ ɪɴᴛᴇʀʀᴜᴘᴛɪᴏɴ  
 ๏ ᴀᴅᴅ ᴍᴇ ᴀɴᴅ ᴇɴᴊᴏʏ ʏᴏᴜʀ ғᴀᴠᴏᴜʀɪᴛᴇ sᴏɴɢs ɪɴ ʜᴅ
 </b></blockquote>
-<b>● ʙᴏᴛ ᴜsᴇʀɴᴀᴍᴇ –</b> <a href="https://t.me/{app.username}">@{app.username}</a>
+<b>● ʙᴏᴛ ᴜsᴇʀɴᴀᴍᴇ –</b> <a href="https://t.me/{nand.username}">@{nand.username}</a>
 """
 
     random_photo = random.choice(SHASHANK_PIC)
