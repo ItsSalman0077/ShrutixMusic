@@ -16,8 +16,8 @@ import random
 from pyrogram import filters
 from pyrogram.enums import ParseMode
 from pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton
-from ShashankMusic import app
-from ShashankMusic.misc import SUDOERS
+from ShrutixMusic import app
+from ShrutixMusic.misc import SUDOERS
 from config import SHASHANK_PIC
 
 
