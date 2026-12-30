@@ -16,12 +16,12 @@ import random
 from pyrogram import filters
 from pyrogram.enums import ParseMode
 from pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton
-from ShrutixMusic import app
+from ShrutixMusic import nand
 from ShrutixMusic.misc import SUDOERS
 from config import SHASHANK_PIC
 
 
-@app.on_message(filters.command("promo") & SUDOERS)
+@nand.on_message(filters.command("promo") & SUDOERS)
 async def promo_post(client, message):
 
     promo_text = f"""
@@ -44,7 +44,7 @@ async def promo_post(client, message):
         [
             InlineKeyboardButton(
                 text="➕ ᴀᴅᴅ ᴍᴇ ʏᴏᴜʀ ɢʀᴏᴜᴘ",
-                url=f"https://t.me/{app.username}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users"
+                url=f"https://t.me/{nand.username}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users"
             ),
         ],
     ]
