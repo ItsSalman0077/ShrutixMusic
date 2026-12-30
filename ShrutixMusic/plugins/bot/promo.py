@@ -49,7 +49,7 @@ async def promo_post(client, message):
         ],
     ]
 
-    await app.send_photo(
+    await nand.send_photo(
         chat_id="@BOTxBOOSTER",
         photo=random_photo,
         caption=promo_text,
