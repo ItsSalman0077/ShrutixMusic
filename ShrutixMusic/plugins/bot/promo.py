@@ -50,7 +50,7 @@ async def promo_post(client, message):
     ]
 
     await app.send_photo(
-        chat_id="@swatibots",
+        chat_id="@BOTxBOOSTER",
         photo=random_photo,
         caption=promo_text,
         reply_markup=InlineKeyboardMarkup(buttons),
